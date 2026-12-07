@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets & Firebase keys (NEVER commit these)
+.env
+*serviceAccount*.json
+*firebase-adminsdk*.json
+android/app/google-services.json
+
+# Personal notes
+notes/*.txt
+
+# Android Studio / Gradle
+android/.gradle/
+android/local.properties
+android/**/build/
+.idea/
+*.iml
+
+# OS
+Thumbs.db
+.DS_Store
